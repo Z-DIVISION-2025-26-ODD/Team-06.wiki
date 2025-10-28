@@ -1,4 +1,74 @@
-1.TANVI KULKARNI
-2.SUSHMITHA M.ANGADI
-3.N.KAVERI
-4.MANOJ.RITTI
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Member Table</title>
+<style>
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+  }
+  th, td {
+    border: 2px solid black;
+    padding: 10px 15px;
+  }
+  th {
+    color: red;
+    text-align: center;
+  }
+  td {
+    color: black;
+  }
+  td.red {
+    color: red;
+    font-weight: bold;
+  }
+  tr:nth-child(even) {
+    background-color: #fff;
+  }
+</style>
+</head>
+<body>
+
+<table>
+  <tr>
+    <th>Sr.no</th>
+    <th>NAME OF THE MEMBERS</th>
+    <th>ROLL NO</th>
+    <th>USN NO</th>
+  </tr>
+  <tr>
+    <td>1.</td>
+    <td>TANVI KULKARNI</td>
+    <td class="red">2607</td>
+    <td class="red">01FE25BBT007</td>
+  </tr>
+  <tr>
+    <td>2.</td>
+    <td>KAVERI NAYAK</td>
+    <td class="red">2636</td>
+    <td class="red">01FE25BBT036</td>
+  </tr>
+  <tr>
+    <td>3.</td>
+    <td>SUSHMITHA ANGADI</td>
+    <td class="red">2646</td>
+    <td class="red">01FE25BBT046</td>
+  </tr>
+  <tr>
+    <td>4.</td>
+    <td>MANOJ RITTI</td>
+    <td class="red">2604</td>
+    <td class="red">01FE25BBT004</td>
+  </tr>
+</table>
+
+</body>
+</html>
+* <pre><code>"text":url</code></pre>
+***
+
